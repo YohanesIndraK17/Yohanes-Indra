@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="ttl dsc">
+  <title id="ttl">Yohanes Indra — IT Professional, Software and Web Developer</title>
+  <desc id="dsc">Animated neon developer banner</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#04000f"/>
+      <stop offset=".5" stop-color="#0d0326"/>
+      <stop offset="1" stop-color="#04000f"/>
+    </linearGradient>
+
+    <radialGradient id="haze" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#5B21B6" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#5B21B6" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="neon" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00E5FF"/>
+      <stop offset=".5" stop-color="#7B2FF7"/>
+      <stop offset="1" stop-color="#00E5FF"/>
+      <animate attributeName="x1" values="-1200;1200" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2400" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#241457" stroke-width=".6"/>
+    </pattern>
+
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: "Fira Code", "Cascadia Code", Consolas, monospace; }
+    .title { font-size: 62px; font-weight: 700; letter-spacing: 10px; }
+    .sub { font-size: 15px; font-weight: 600; letter-spacing: 6px; fill: #9be8ff; }
+    .tag { font-size: 12px; letter-spacing: 2px; fill: #6d5bd0; }
+    .blink { animation: blink 1.1s steps(2, start) infinite; }
+    @keyframes blink { to { visibility: hidden; } }
+  </style>
+
+  <rect width="1200" height="330" fill="url(#bg)"/>
+  <rect width="1200" height="330" fill="url(#grid)" opacity=".55"/>
+  <ellipse cx="600" cy="165" rx="520" ry="170" fill="url(#haze)"/>
+
+  <!-- orbit rings -->
+  <g fill="none" stroke-width="1">
+    <ellipse cx="600" cy="165" rx="470" ry="132" stroke="#7B2FF7" stroke-opacity=".3" stroke-dasharray="6 14">
+      <animateTransform attributeName="transform" type="rotate" from="0 600 165" to="360 600 165" dur="60s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="600" cy="165" rx="370" ry="100" stroke="#00E5FF" stroke-opacity=".25" stroke-dasharray="3 18">
+      <animateTransform attributeName="transform" type="rotate" from="360 600 165" to="0 600 165" dur="45s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+
+  <!-- floating particles -->
+  <g fill="#00E5FF">
+    <circle cx="130" cy="250" r="2">
+      <animate attributeName="cy" values="250;205;250" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".15;1;.15" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="260" cy="90" r="1.6">
+      <animate attributeName="cy" values="90;135;90" dur="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".1;.9;.1" dur="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="420" cy="270" r="1.4">
+      <animate attributeName="cy" values="270;225;270" dur="5.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".2;.8;.2" dur="5.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="760" cy="80" r="2.2">
+      <animate attributeName="cy" values="80;120;80" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".12;.9;.12" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="920" cy="260" r="1.8">
+      <animate attributeName="cy" values="260;215;260" dur="6.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".15;.85;.15" dur="6.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1080" cy="110" r="1.4">
+      <animate attributeName="cy" values="110;150;110" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".12;.8;.12" dur="7s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- frame -->
+  <rect x="22" y="22" width="1156" height="286" rx="20" fill="none" stroke="#00E5FF" stroke-opacity=".22" stroke-width="6" filter="url(#soft)"/>
+  <rect x="22" y="22" width="1156" height="286" rx="20" fill="none" stroke="url(#neon)" stroke-width="1.6"/>
+
+  <!-- corner brackets -->
+  <g stroke="#00E5FF" stroke-width="2.4" stroke-linecap="round" opacity=".85">
+    <path d="M44 44v14M44 44h14"/>
+    <path d="M1156 44v14M1156 44h-14"/>
+    <path d="M44 286v-14M44 286h14"/>
+    <path d="M1156 286v-14M1156 286h-14"/>
+  </g>
+
+  <!-- scanline -->
+  <rect x="22" y="22" width="1156" height="46" fill="#00E5FF" opacity=".05">
+    <animate attributeName="y" values="22;262;22" dur="7s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- text -->
+  <text class="mono tag" x="52" y="62">~/yohanes-indra</text>
+  <text class="mono tag" x="1148" y="62" text-anchor="end">SYSTEM ONLINE <tspan class="blink" fill="#00FF9D">&#9679;</tspan></text>
+
+  <text class="mono title" x="600" y="150" text-anchor="middle" fill="#00E5FF" opacity=".55" filter="url(#glow)">YOHANES INDRA</text>
+  <text class="mono title" x="600" y="150" text-anchor="middle" fill="#ffffff">YOHANES INDRA</text>
+
+  <rect x="470" y="184" width="260" height="2" rx="1" fill="url(#neon)">
+    <animate attributeName="width" values="120;320;120" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="540;440;540" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <text class="mono sub" x="600" y="222" text-anchor="middle">IT PROFESSIONAL &#183; SOFTWARE &amp; WEB DEVELOPER</text>
+  <text class="mono" x="600" y="262" text-anchor="middle" font-size="13" letter-spacing="3" fill="#7B2FF7">PHP &#183; LARAVEL &#183; PYTHON &#183; JAVASCRIPT &#183; MYSQL</text>
+</svg>
