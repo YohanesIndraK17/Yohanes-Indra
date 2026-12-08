@@ -4,7 +4,7 @@
 <img width="100%" src="./assets/hero.svg" alt="Yohanes Indra — animated neon banner" />
 
 <!-- ═══════════════ TYPING ANIMATION ═══════════════ -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2200&pause=700&color=00E5FF&center=true&vCenter=true&width=900&lines=Welcome+to+my+digital+world+%F0%9F%91%8B;IT+Professional+%7C+Software+%26+Web+Developer;Laravel+%26+PHP+Developer;Python+Enthusiast+%7C+UI%2FUX+Designer;Code.+Create.+Innovate." alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2200&pause=700&color=00E5FF&center=true&vCenter=true&width=900&lines=Welcome+to+my+digital+world+%F0%9F%91%8B;IT+Professional+%7C+Web+Developer;Web+Design+%26+UI%2FUX+Enthusiast;Laravel+%26+PHP+Developer;Turning+ideas+into+beautiful+websites;Code.+Create.+Innovate." alt="Typing animation" />
 
 <br/>
 
@@ -14,7 +14,7 @@
 </a>
 <img src="https://img.shields.io/github/followers/YohanesIndraK17?label=FOLLOWERS&style=for-the-badge&color=00E5FF&logo=github&logoColor=white" alt="Followers" />
 <img src="https://img.shields.io/badge/STATUS-CURRENTLY%20WORKING-00FF9D?style=for-the-badge&logo=statuspage&logoColor=white" alt="Currently working" />
-<img src="https://img.shields.io/badge/FOCUS-WEB%20%26%20SOFTWARE-7B2FF7?style=for-the-badge&logo=target&logoColor=white" alt="Focus" />
+<img src="https://img.shields.io/badge/FOCUS-WEB%20DEVELOPMENT%20%26%20WEB%20DESIGN-7B2FF7?style=for-the-badge&logo=target&logoColor=white" alt="Focus: Web Development and Web Design" />
 
 <br/>
 
@@ -28,7 +28,7 @@
 
 <div align="center">
 
-**IT Professional** who turns ideas into modern, scalable and human-friendly digital products.
+**IT Professional** focused on **web development** and **web design** — turning ideas into modern, responsive and human-friendly digital experiences.
 
 *Code. Create. Innovate.*
 
@@ -39,22 +39,22 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎨 &nbsp;UI / UX Design</h3>
-      Designing intuitive, accessible and user-friendly interfaces that feel effortless.
+      <h3>🌐 &nbsp;Web Development</h3>
+      Building modern, responsive and high-performance websites from concept to deployment.
     </td>
     <td width="50%" valign="top">
-      <h3>⚙️ &nbsp;Backend Engineering</h3>
-      Building secure APIs and scalable server-side systems with Laravel, PHP and MySQL.
+      <h3>🎨 &nbsp;Web Design &amp; UI/UX</h3>
+      Designing clean, intuitive and accessible interfaces that feel effortless.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌐 &nbsp;Web Development</h3>
-      Developing modern, responsive web applications from concept to deployment.
+      <h3>📱 &nbsp;Responsive Frontend</h3>
+      Crafting pixel-perfect layouts that look great on every screen size.
     </td>
     <td width="50%" valign="top">
-      <h3>🚀 &nbsp;Continuous Learning</h3>
-      Exploring new technologies and improving development workflows every single day.
+      <h3>⚙️ &nbsp;Backend &amp; Database</h3>
+      Powering websites with secure APIs and scalable Laravel, PHP and MySQL systems.
     </td>
   </tr>
 </table>

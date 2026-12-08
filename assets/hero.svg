@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="ttl dsc">
-  <title id="ttl">Yohanes Indra — IT Professional, Software and Web Developer</title>
+  <title id="ttl">Yohanes Indra — IT Professional, Web Developer and Web Designer</title>
   <desc id="dsc">Animated neon developer banner</desc>
 
   <defs>
@@ -119,6 +119,6 @@
     <animate attributeName="x" values="540;440;540" dur="6s" repeatCount="indefinite"/>
   </rect>
 
-  <text class="mono sub" x="600" y="222" text-anchor="middle">IT PROFESSIONAL &#183; SOFTWARE &amp; WEB DEVELOPER</text>
+  <text class="mono sub" x="600" y="222" text-anchor="middle">IT PROFESSIONAL &#183; WEB DEVELOPER &amp; WEB DESIGNER</text>
   <text class="mono" x="600" y="262" text-anchor="middle" font-size="13" letter-spacing="3" fill="#7B2FF7">PHP &#183; LARAVEL &#183; PYTHON &#183; JAVASCRIPT &#183; MYSQL</text>
 </svg>

@@ -64,7 +64,7 @@
       <tspan class="txt">        </tspan><tspan class="self">self</tspan><tspan class="txt">.role    = </tspan><tspan class="str">"IT Professional"</tspan>
     </text>
     <text class="line" x="80" y="210" style="animation-delay:1.35s">
-      <tspan class="txt">        </tspan><tspan class="self">self</tspan><tspan class="txt">.focus   = [</tspan><tspan class="str">"Web"</tspan><tspan class="txt">, </tspan><tspan class="str">"Software"</tspan><tspan class="txt">, </tspan><tspan class="str">"UI/UX"</tspan><tspan class="txt">]</tspan>
+      <tspan class="txt">        </tspan><tspan class="self">self</tspan><tspan class="txt">.focus   = [</tspan><tspan class="str">"Web Development"</tspan><tspan class="txt">, </tspan><tspan class="str">"Web Design"</tspan><tspan class="txt">, </tspan><tspan class="str">"UI/UX"</tspan><tspan class="txt">]</tspan>
     </text>
     <text class="line" x="80" y="244" style="animation-delay:1.8s">
       <tspan class="txt">        </tspan><tspan class="self">self</tspan><tspan class="txt">.stack   = [</tspan><tspan class="str">"PHP"</tspan><tspan class="txt">, </tspan><tspan class="str">"Laravel"</tspan><tspan class="txt">, </tspan><tspan class="str">"Python"</tspan><tspan class="txt">, </tspan><tspan class="str">"JavaScript"</tspan><tspan class="txt">]</tspan>
