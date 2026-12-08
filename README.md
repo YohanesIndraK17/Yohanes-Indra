@@ -13,7 +13,7 @@
   <img src="https://komarev.com/ghpvc/?username=YohanesIndraK17&label=PROFILE+VIEWS&color=7B2FF7&style=for-the-badge" alt="Profile views" />
 </a>
 <img src="https://img.shields.io/github/followers/YohanesIndraK17?label=FOLLOWERS&style=for-the-badge&color=00E5FF&logo=github&logoColor=white" alt="Followers" />
-<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-00FF9D?style=for-the-badge&logo=vercel&logoColor=white" alt="Open to work" />
+<img src="https://img.shields.io/badge/STATUS-CURRENTLY%20WORKING-00FF9D?style=for-the-badge&logo=statuspage&logoColor=white" alt="Currently working" />
 <img src="https://img.shields.io/badge/FOCUS-WEB%20%26%20SOFTWARE-7B2FF7?style=for-the-badge&logo=target&logoColor=white" alt="Focus" />
 
 <br/>
