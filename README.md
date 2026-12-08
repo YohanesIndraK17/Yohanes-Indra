@@ -76,8 +76,8 @@
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YohanesIndraK17&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050014&title_color=00FFFF&icon_color=7B2FF7&text_color=FFFFFF&rank_icon=github" alt="GitHub stats" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YohanesIndraK17&layout=compact&theme=tokyonight&hide_border=true&bg_color=050014&title_color=00FFFF&text_color=FFFFFF" alt="Top languages" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YohanesIndraK17&theme=tokyonight" alt="GitHub stats" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YohanesIndraK17&theme=tokyonight&utcOffset=7" alt="Productive time" />
 
 <br/><br/>
 
@@ -85,9 +85,9 @@
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YohanesIndraK17&bg_color=050014&color=00FFFF&line=7B2FF7&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph" />
+<img width="70%" src="https://github-contribution-stats.vercel.app/api?username=YohanesIndraK17&theme=tokyonight" alt="Contribution stats" />
 
-<br/>
+<br/><br/>
 
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YohanesIndraK17&theme=tokyonight" alt="Profile summary" />
 
